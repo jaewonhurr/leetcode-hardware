@@ -1,4 +1,4 @@
-# LeetCode Problems for Hardware Interview
+# LeetCode for Hardware Interviews
 
 A curated collection of LeetCode solutions focused on topics commonly tested in hardware and systems engineering interviews. Problems are organized by category, covering bit manipulation, arrays, linked lists, binary search, design patterns, and dynamic programming.
 
